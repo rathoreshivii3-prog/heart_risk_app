@@ -151,7 +151,7 @@ if st.button("Estimate risk", type="primary", use_container_width=True):
     try:
         import shap
         import matplotlib.pyplot as plt
-        xt = plain_pipe[:-1].transform(x)
+        xt = plain_pipe.named_steps["scaler"].transform(plain_pipe.named_steps["imputer"].transform(x))
         sv = shap.TreeExplainer(plain_pipe.named_steps["clf"]).shap_values(xt)[0]
         contrib = pd.Series(sv, index=COMMON).sort_values()
         fig, ax = plt.subplots(figsize=(6, 3.2))
