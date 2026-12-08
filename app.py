@@ -95,56 +95,56 @@ html, body, [class*="css"], .stApp { font-family: 'IBM Plex Sans', system-ui, sa
 #MainMenu, footer, [data-testid="stToolbar"], [data-testid="stDecoration"] { display: none !important; }
 header[data-testid="stHeader"] { background: transparent; height: 0; }
 .block-container { max-width: 1180px; padding-top: 1.4rem; padding-bottom: 3rem; }
-h1, h2, h3, .serif { font-family: 'Source Serif 4', Georgia, serif !important; color: #12303A; letter-spacing: -0.01em; }
+h1, h2, h3, .serif { font-family: 'Source Serif 4', Georgia, serif !important; color: #1F2347; letter-spacing: -0.01em; }
 
 .topbar { display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap;
-  background:#12303A; color:#fff; border-radius:16px; padding:18px 26px; margin-bottom:22px; }
+  background:#1F2347; color:#fff; border-radius:16px; padding:18px 26px; margin-bottom:22px; }
 .brand { display:flex; align-items:center; gap:14px; }
 .brand svg { flex:none; }
 .brand-name { font-family:'Source Serif 4',serif; font-size:1.55rem; font-weight:600; line-height:1.1; }
-.brand-sub { font-size:.86rem; color:#9FC3C3; margin-top:3px; }
-.pill { font-size:.8rem; color:#D5ECEC; border:1px solid #3B6470; border-radius:999px; padding:6px 14px; }
+.brand-sub { font-size:.86rem; color:#B6BCF0; margin-top:3px; }
+.pill { font-size:.8rem; color:#E0E3FF; border:1px solid #4B4F8C; border-radius:999px; padding:6px 14px; }
 
-.section-title { font-family:'Source Serif 4',serif; font-size:1.18rem; font-weight:600; color:#12303A; margin:2px 0 2px; }
-.section-note { font-size:.86rem; color:#5B7480; margin:0 0 10px; }
+.section-title { font-family:'Source Serif 4',serif; font-size:1.18rem; font-weight:600; color:#1F2347; margin:2px 0 2px; }
+.section-note { font-size:.86rem; color:#66688A; margin:0 0 10px; }
 
-[data-testid="stVerticalBlockBorderWrapper"] { background:#fff; border:1px solid #DDE6E8 !important; border-radius:14px !important; box-shadow:0 1px 2px rgba(18,48,58,.04); }
+[data-testid="stVerticalBlockBorderWrapper"] { background:#fff; border:1px solid #E3E1F1 !important; border-radius:14px !important; box-shadow:0 1px 2px rgba(18,48,58,.04); }
 [data-testid="stForm"] { border:none; padding:0; }
-label p, .stSelectbox label p, .stSlider label p { font-size:.88rem !important; font-weight:500 !important; color:#2B4852 !important; }
-div[data-baseweb="select"] > div { border-radius:10px; border-color:#CBD8DB; background:#FBFDFD; }
-button[kind="primaryFormSubmit"], button[kind="primary"] { background:#0B6E6E; border:none; border-radius:12px; padding:.7rem 1rem; font-weight:600; font-size:1rem; }
-button[kind="primaryFormSubmit"]:hover, button[kind="primary"]:hover { background:#095858; }
+label p, .stSelectbox label p, .stSlider label p { font-size:.88rem !important; font-weight:500 !important; color:#33365C !important; }
+div[data-baseweb="select"] > div { border-radius:10px; border-color:#D2D0E6; background:#FCFCFF; }
+button[kind="primaryFormSubmit"], button[kind="primary"] { background:#4338CA; border:none; border-radius:12px; padding:.7rem 1rem; font-weight:600; font-size:1rem; }
+button[kind="primaryFormSubmit"]:hover, button[kind="primary"]:hover { background:#3730A3; }
 
-.card { background:#fff; border:1px solid #DDE6E8; border-radius:14px; padding:20px 22px; margin-bottom:16px; box-shadow:0 1px 2px rgba(18,48,58,.04); }
+.card { background:#fff; border:1px solid #E3E1F1; border-radius:14px; padding:20px 22px; margin-bottom:16px; box-shadow:0 1px 2px rgba(18,48,58,.04); }
 .card h3 { margin:0 0 4px; font-size:1.18rem; }
-.muted { color:#5B7480; font-size:.88rem; }
+.muted { color:#66688A; font-size:.88rem; }
 
 .outcome { display:flex; align-items:center; gap:10px; border-radius:12px; padding:14px 16px; margin-top:6px; font-size:.95rem; line-height:1.45; }
-.outcome.ok { background:#E6F4F1; color:#0B4F4B; border:1px solid #BFE0DA; }
-.outcome.alert { background:#FDECEA; color:#7A1C12; border:1px solid #F5C2BC; }
+.outcome.ok { background:#E8EEFF; color:#1E2F8A; border:1px solid #C7D5FF; }
+.outcome.alert { background:#FFF1E0; color:#7A3E06; border:1px solid #FAD3A0; }
 .outcome b { font-weight:600; }
 .dot { width:11px; height:11px; border-radius:50%; flex:none; }
-.ok .dot { background:#0B8A7F; } .alert .dot { background:#C8382B; }
+.ok .dot { background:#4338CA; } .alert .dot { background:#D9660B; }
 
 .tiles { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin:4px 0 6px; }
-.tile { background:#F4F8F8; border-radius:12px; padding:12px 14px; }
-.tile .k { font-size:.8rem; color:#5B7480; }
-.tile .v { font-family:'Source Serif 4',serif; font-size:1.45rem; font-weight:600; color:#12303A; margin-top:2px; }
+.tile { background:#F3F2FB; border-radius:12px; padding:12px 14px; }
+.tile .k { font-size:.8rem; color:#66688A; }
+.tile .v { font-family:'Source Serif 4',serif; font-size:1.45rem; font-weight:600; color:#1F2347; margin-top:2px; }
 
-.factor { display:grid; grid-template-columns: 1.15fr 1.5fr; gap:12px; align-items:center; padding:7px 0; border-bottom:1px solid #EEF3F4; }
+.factor { display:grid; grid-template-columns: 1.15fr 1.5fr; gap:12px; align-items:center; padding:7px 0; border-bottom:1px solid #ECEBF6; }
 .factor:last-child { border-bottom:none; }
-.f-name { font-size:.9rem; color:#12303A; font-weight:500; }
-.f-val { font-size:.8rem; color:#5B7480; }
-.track { position:relative; height:12px; background:#F1F5F6; border-radius:6px; }
-.track:after { content:""; position:absolute; left:50%; top:-3px; bottom:-3px; width:1.5px; background:#9DB1B8; }
+.f-name { font-size:.9rem; color:#1F2347; font-weight:500; }
+.f-val { font-size:.8rem; color:#66688A; }
+.track { position:relative; height:12px; background:#EFEEF8; border-radius:6px; }
+.track:after { content:""; position:absolute; left:50%; top:-3px; bottom:-3px; width:1.5px; background:#A5A7C6; }
 .bar { position:absolute; top:0; height:12px; border-radius:6px; }
-.bar.up { background:#D2594B; left:50%; } .bar.down { background:#2A8C8C; right:50%; }
-.legend { display:flex; gap:18px; font-size:.8rem; color:#5B7480; margin-top:10px; }
+.bar.up { background:#E8751A; left:50%; } .bar.down { background:#5B7BE0; right:50%; }
+.legend { display:flex; gap:18px; font-size:.8rem; color:#66688A; margin-top:10px; }
 .legend i { display:inline-block; width:10px; height:10px; border-radius:3px; margin-right:6px; vertical-align:-1px; }
 
-.placeholder { text-align:center; padding:46px 20px; color:#5B7480; }
+.placeholder { text-align:center; padding:46px 20px; color:#66688A; }
 .placeholder svg { opacity:.55; margin-bottom:10px; }
-.footer { margin-top:26px; padding:16px 4px 0; border-top:1px solid #DDE6E8; font-size:.8rem; color:#6B828C; line-height:1.55; }
+.footer { margin-top:26px; padding:16px 4px 0; border-top:1px solid #E3E1F1; font-size:.8rem; color:#7A7C9C; line-height:1.55; }
 </style>
 """
 st.markdown(CSS, unsafe_allow_html=True)
@@ -152,9 +152,9 @@ st.markdown(CSS, unsafe_allow_html=True)
 st.markdown("""
 <div class="topbar">
   <div class="brand">
-    <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="11" fill="#0B6E6E"/>
+    <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="11" fill="#4338CA"/>
     <path d="M20 31s-9-5.6-9-12.2A5.3 5.3 0 0 1 20 15.5a5.3 5.3 0 0 1 9 3.3C29 25.4 20 31 20 31Z" fill="#fff"/>
-    <path d="M8 21h6l2-4 3 8 2.5-6 1.5 2H32" stroke="#0B6E6E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <path d="M8 21h6l2-4 3 8 2.5-6 1.5 2H32" stroke="#4338CA" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
     <div><div class="brand-name">CardioScreen</div>
     <div class="brand-sub">Cardiac risk screening support &middot; research prototype</div></div>
   </div>
@@ -237,18 +237,18 @@ def gauge_svg(p, t):
     nx, ny = pt(p, 92)
     tx0, ty0 = pt(t, r - 20); tx1, ty1 = pt(t, r + 20)
     lx, ly = pt(t, r + 34)
-    col = "#C8382B" if p >= t else "#0B6E6E"
+    col = "#D9660B" if p >= t else "#4338CA"
     return (
         '<svg viewBox="0 0 320 200" width="100%" style="max-width:380px;display:block;margin:0 auto">'
-        + arc(0, t, "#BFE0DA") + arc(t, 1, "#F5C2BC")
-        + f'<line x1="{tx0:.1f}" y1="{ty0:.1f}" x2="{tx1:.1f}" y2="{ty1:.1f}" stroke="#12303A" stroke-width="2.5"/>'
-        + f'<text x="{lx:.1f}" y="{ly:.1f}" font-size="11" fill="#5B7480" text-anchor="middle">alert {t:.0%}</text>'
+        + arc(0, t, "#C7D5FF") + arc(t, 1, "#FAD3A0")
+        + f'<line x1="{tx0:.1f}" y1="{ty0:.1f}" x2="{tx1:.1f}" y2="{ty1:.1f}" stroke="#1F2347" stroke-width="2.5"/>'
+        + f'<text x="{lx:.1f}" y="{ly:.1f}" font-size="11" fill="#66688A" text-anchor="middle">alert {t:.0%}</text>'
         + f'<line x1="{cx}" y1="{cy}" x2="{nx:.1f}" y2="{ny:.1f}" stroke="{col}" stroke-width="4" stroke-linecap="round"/>'
         + f'<circle cx="{cx}" cy="{cy}" r="9" fill="{col}"/><circle cx="{cx}" cy="{cy}" r="3.5" fill="#fff"/>'
         + f'<text x="{cx}" y="{cy + 38}" font-family="Source Serif 4, serif" font-size="34" font-weight="600" '
-        + f'fill="#12303A" text-anchor="middle">{p:.0%}</text>'
-        + '<text x="42" y="182" font-size="11" fill="#7C929A" text-anchor="middle">0%</text>'
-        + '<text x="278" y="182" font-size="11" fill="#7C929A" text-anchor="middle">100%</text>'
+        + f'fill="#1F2347" text-anchor="middle">{p:.0%}</text>'
+        + '<text x="42" y="182" font-size="11" fill="#8587A8" text-anchor="middle">0%</text>'
+        + '<text x="278" y="182" font-size="11" fill="#8587A8" text-anchor="middle">100%</text>'
         + '</svg>')
 
 
@@ -307,7 +307,7 @@ with right:
     if res is None:
         st.markdown(
             '<div class="card placeholder"><svg width="54" height="54" viewBox="0 0 24 24" fill="none" '
-            'stroke="#0B6E6E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">'
+            'stroke="#4338CA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">'
             '<path d="M3 12h4l2-5 4 10 2-5h6"/></svg>'
             '<h3>No assessment yet</h3>'
             '<div class="muted">Complete the patient details and choose Run assessment.<br>'
@@ -327,7 +327,7 @@ with right:
             f'<div class="tile"><div class="k">Estimated probability</div><div class="v">{p:.0%}</div></div>'
             f'<div class="tile"><div class="k">Alert threshold</div><div class="v">{T90:.0%}</div></div>'
             f'<div class="tile"><div class="k">Screening result</div>'
-            f'<div class="v" style="color:{"#C8382B" if flag else "#0B6E6E"}">{"Alert" if flag else "Below alert"}</div></div>'
+            f'<div class="v" style="color:{"#D9660B" if flag else "#4338CA"}">{"Alert" if flag else "Below alert"}</div></div>'
             f'</div>'
             f'<div class="outcome {"alert" if flag else "ok"}"><span class="dot"></span><span>{msg}</span></div>'
             f'</div>', unsafe_allow_html=True)
@@ -336,8 +336,8 @@ with right:
                 f'<div class="card"><h3>What drove this estimate</h3>'
                 f'<div class="muted">Contribution of each input to this patient\'s result</div>'
                 f'<div style="margin-top:8px">{factors_html(res["contrib"], res["vals"])}</div>'
-                f'<div class="legend"><span><i style="background:#D2594B"></i>Raises estimated risk</span>'
-                f'<span><i style="background:#2A8C8C"></i>Lowers estimated risk</span></div></div>',
+                f'<div class="legend"><span><i style="background:#E8751A"></i>Raises estimated risk</span>'
+                f'<span><i style="background:#5B7BE0"></i>Lowers estimated risk</span></div></div>',
                 unsafe_allow_html=True)
         else:
             st.caption("The factor breakdown is unavailable for this run.")
